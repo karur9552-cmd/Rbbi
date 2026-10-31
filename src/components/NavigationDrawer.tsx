@@ -8,6 +8,7 @@ import {
   HelpCircle,
   Inbox,
   Info,
+  Lock,
   Mail,
   Send,
   Settings,
@@ -25,6 +26,7 @@ interface NavigationDrawerProps {
   onClose: () => void;
   activeCategory: ActiveCategory;
   onSelectCategory: (category: ActiveCategory) => void;
+  onLockApp?: () => void;
 }
 
 export function NavigationDrawer({
@@ -32,6 +34,7 @@ export function NavigationDrawer({
   onClose,
   activeCategory,
   onSelectCategory,
+  onLockApp,
 }: NavigationDrawerProps) {
   if (!isOpen) return null;
 
@@ -244,6 +247,21 @@ export function NavigationDrawer({
             <Settings className="w-5 h-5 text-neutral-600" />
             <span>Settings</span>
           </div>
+
+          {/* Lock App */}
+          {onLockApp && (
+            <button
+              type="button"
+              onClick={() => {
+                onClose();
+                onLockApp();
+              }}
+              className="w-full flex items-center gap-4 px-6 py-2.5 text-sm font-medium text-neutral-700 hover:bg-neutral-100 cursor-pointer text-left"
+            >
+              <Lock className="w-5 h-5 text-neutral-600" />
+              <span>Lock Gmail</span>
+            </button>
+          )}
 
           {/* Help */}
           <div className="w-full flex items-center gap-4 px-6 py-2.5 text-sm font-medium text-neutral-700 hover:bg-neutral-100 cursor-pointer">

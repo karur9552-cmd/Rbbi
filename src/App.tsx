@@ -14,11 +14,13 @@ import { EmailDetailView } from './components/EmailDetailView';
 import { EmailItem } from './components/EmailItem';
 import { MeetView } from './components/MeetView';
 import { NavigationDrawer } from './components/NavigationDrawer';
+import { PinLockScreen } from './components/PinLockScreen';
 import { SearchBar } from './components/SearchBar';
 import { INITIAL_EMAILS } from './data/mockEmails';
 import { ActiveCategory, ActiveTab, Email } from './types';
 
 export default function App() {
+  const [isUnlocked, setIsUnlocked] = useState<boolean>(false);
   const [emails, setEmails] = useState<Email[]>(INITIAL_EMAILS);
   const [activeTab, setActiveTab] = useState<ActiveTab>('mail');
   const [activeCategory, setActiveCategory] = useState<ActiveCategory>('primary');
@@ -158,6 +160,10 @@ export default function App() {
     });
   }, [emails, searchQuery, activeCategory]);
 
+  if (!isUnlocked) {
+    return <PinLockScreen onUnlock={() => setIsUnlocked(true)} />;
+  }
+
   return (
     <div className="w-full h-[100dvh] max-h-[100dvh] flex flex-col bg-[#f8f9fa] overflow-hidden select-none antialiased">
       {/* Top Search Bar (Absolute Top of the Application) */}
@@ -282,6 +288,10 @@ export default function App() {
         onSelectCategory={(cat) => {
           setActiveCategory(cat);
           setSelectedEmail(null);
+        }}
+        onLockApp={() => {
+          setIsUnlocked(false);
+          showToast('Gmail locked');
         }}
       />
 

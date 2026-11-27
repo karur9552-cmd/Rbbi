@@ -108,11 +108,11 @@ export default function App() {
     const created: Email = {
       id: `email-${Date.now()}`,
       isSent: true,
-      sender: 'GCR Tech Raja',
+      sender: 'Raja Gopal',
       senderEmail: 'gcrtech.raja@gmail.com',
       toEmail: newMsg.to,
       recipientName,
-      avatarText: recipientName.charAt(0).toUpperCase() || 'G',
+      avatarText: recipientName.charAt(0).toUpperCase() || 'R',
       avatarColor: 'bg-[#0b57d0]',
       subject: newMsg.subject,
       snippet: newMsg.body.slice(0, 45) + '...',

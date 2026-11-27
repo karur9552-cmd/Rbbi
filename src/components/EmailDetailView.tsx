@@ -213,10 +213,18 @@ export function EmailDetailView({
           <div className="bg-[#f0f4f9] rounded-2xl p-4 my-3 text-[13.5px] border border-neutral-200/60 shadow-xs animate-fadeIn select-text">
             <div className="grid grid-cols-[55px_1fr] gap-y-2 text-neutral-800">
               <span className="text-neutral-500 font-normal">From</span>
-              <span className="font-normal select-text break-all">{fromEmail}</span>
+              <span className="font-normal select-text break-all">
+                {fromEmail === 'gcrtech.raja@gmail.com'
+                  ? 'Raja Gopal <gcrtech.raja@gmail.com>'
+                  : fromEmail}
+              </span>
 
               <span className="text-neutral-500 font-normal">To</span>
-              <span className="font-normal select-text break-all">{toEmail}</span>
+              <span className="font-normal select-text break-all">
+                {toEmail === 'gcrtech.raja@gmail.com'
+                  ? 'Raja Gopal <gcrtech.raja@gmail.com>'
+                  : toEmail}
+              </span>
 
               <span className="text-neutral-500 font-normal">Date</span>
               <span className="font-normal">{dateStr}</span>

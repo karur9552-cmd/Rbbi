@@ -120,7 +120,7 @@ export function SearchBar({
               />
             ) : null}
             <div className="w-full h-full bg-[#0b57d0] text-white flex items-center justify-center font-medium text-xs">
-              G
+              R
             </div>
           </button>
         )}

@@ -50,12 +50,12 @@ export function AccountSwitcherModal({
               />
             ) : (
               <div className="w-full h-full bg-[#0b57d0] text-white flex items-center justify-center text-xl font-bold">
-                G
+                R
               </div>
             )}
           </div>
 
-          <h3 className="font-semibold text-neutral-900 text-[15px]">GCR Tech Raja</h3>
+          <h3 className="font-semibold text-neutral-900 text-[15px]">Raja Gopal</h3>
           <p className="text-neutral-600 text-sm mt-0.5 font-normal">
             gcrtech.raja@gmail.com
           </p>

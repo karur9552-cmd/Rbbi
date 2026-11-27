@@ -242,7 +242,7 @@ export default function App() {
             </div>
 
             {/* Email List */}
-            <div className="flex-1 overflow-y-auto divide-y divide-neutral-100/40">
+            <div className="flex-1 overflow-y-auto pb-20 divide-y divide-neutral-100/40">
               {filteredEmails.length === 0 ? (
                 <div className="py-20 text-center text-neutral-400 select-none">
                   <p className="text-sm">No messages found</p>

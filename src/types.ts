@@ -3,6 +3,8 @@ export interface Email {
   sender: string;
   senderEmail: string;
   toEmail?: string;
+  recipientName?: string;
+  isSent?: boolean;
   avatarImage?: string;
   avatarText?: string;
   avatarColor?: string;
@@ -23,6 +25,11 @@ export interface Email {
   };
   labels?: string[];
   dateDetail?: string;
+  attachments?: {
+    name: string;
+    size: string;
+    imageUrl?: string;
+  }[];
 }
 
 export type ActiveTab = 'mail' | 'meet';

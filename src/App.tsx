@@ -4,7 +4,6 @@
  */
 
 import React, { useMemo, useState } from 'react';
-import userAvatar from './assets/images/gmail_user_avatar_1791694056292.jpg';
 import { AccountSwitcherModal } from './components/AccountSwitcherModal';
 import { BottomNav } from './components/BottomNav';
 import { CategoryItem } from './components/CategoryItem';
@@ -18,6 +17,8 @@ import { PinLockScreen } from './components/PinLockScreen';
 import { SearchBar } from './components/SearchBar';
 import { INITIAL_EMAILS } from './data/mockEmails';
 import { ActiveCategory, ActiveTab, Email } from './types';
+
+const userAvatar = '/assets/aistudio/IMG_20261127_194207_644eab0f.jpg';
 
 export default function App() {
   const [isUnlocked, setIsUnlocked] = useState<boolean>(false);
@@ -103,11 +104,15 @@ export default function App() {
 
   // Send new composed email
   const handleSendEmail = (newMsg: { to: string; subject: string; body: string }) => {
+    const recipientName = newMsg.to.includes('@') ? newMsg.to.split('@')[0] : newMsg.to;
     const created: Email = {
       id: `email-${Date.now()}`,
-      sender: 'Me',
-      senderEmail: 'r32071381@gmail.com',
-      avatarText: 'R',
+      isSent: true,
+      sender: 'GCR Tech Raja',
+      senderEmail: 'gcrtech.raja@gmail.com',
+      toEmail: newMsg.to,
+      recipientName,
+      avatarText: recipientName.charAt(0).toUpperCase() || 'G',
       avatarColor: 'bg-[#0b57d0]',
       subject: newMsg.subject,
       snippet: newMsg.body.slice(0, 45) + '...',
@@ -116,7 +121,7 @@ export default function App() {
       unread: false,
       starred: false,
       category: 'primary',
-      dateDetail: 'Just now',
+      dateDetail: 'Nov 27, 2026, Just now',
     };
     setEmails((prev) => [created, ...prev]);
     showToast('Sending message... Sent');
@@ -130,33 +135,35 @@ export default function App() {
         const q = searchQuery.toLowerCase();
         return (
           item.sender.toLowerCase().includes(q) ||
+          (item.recipientName?.toLowerCase().includes(q) ?? false) ||
+          (item.toEmail?.toLowerCase().includes(q) ?? false) ||
           item.subject.toLowerCase().includes(q) ||
           item.snippet.toLowerCase().includes(q)
         );
       }
 
       // Category filter
+      if (activeCategory === 'sent') {
+        return Boolean(item.isSent);
+      }
       if (activeCategory === 'starred') {
         return item.starred;
       }
       if (activeCategory === 'updates') {
-        return item.category === 'updates' || item.isCategoryRow;
+        return !item.isSent && (item.category === 'updates' || item.isCategoryRow);
       }
       if (activeCategory === 'promotions') {
-        return item.category === 'promotions' || item.isCategoryRow;
+        return !item.isSent && (item.category === 'promotions' || item.isCategoryRow);
       }
       if (activeCategory === 'social') {
-        return item.category === 'social';
-      }
-      if (activeCategory === 'sent') {
-        return item.sender === 'Me';
+        return !item.isSent && item.category === 'social';
       }
       if (activeCategory === 'all') {
-        return true;
+        return !item.isSent;
       }
 
-      // Default: 'primary' includes primary emails and category group headers
-      return true;
+      // Default: 'primary' includes received primary emails and category group headers
+      return !item.isSent;
     });
   }, [emails, searchQuery, activeCategory]);
 
@@ -293,6 +300,7 @@ export default function App() {
           setIsUnlocked(false);
           showToast('Gmail locked');
         }}
+        sentCount={emails.filter((e) => e.isSent).length}
       />
 
       {/* Account Switcher Modal */}

@@ -40,9 +40,9 @@ export function EmailDetailView({
   const [sentToast, setSentToast] = useState(false);
   const [showSecurityModal, setShowSecurityModal] = useState(false);
 
-  const fromEmail = email.senderEmail || 'finance@rbi.org.in';
-  const toEmail = email.toEmail || 'r32071381@gmail.com';
-  const dateStr = email.dateDetail || '12/10/2026, 10:18 AM';
+  const fromEmail = email.senderEmail || 'notifications@vercel.com';
+  const toEmail = email.toEmail || 'gcrtech.raja@gmail.com';
+  const dateStr = email.dateDetail || 'Nov 27, 2026, 11:18 AM';
 
   const handleSendReply = () => {
     if (!replyText.trim()) return;
@@ -114,7 +114,7 @@ export function EmailDetailView({
             <h1 className="text-[19px] font-normal text-neutral-900 leading-snug">
               {email.subject}{' '}
               <span className="inline-block text-[11px] font-medium bg-[#e1f0ff] text-[#0b57d0] px-2 py-0.5 rounded ml-1 align-middle">
-                Inbox
+                {email.isSent ? 'Sent' : 'Inbox'}
               </span>
             </h1>
           </div>
@@ -171,7 +171,7 @@ export function EmailDetailView({
                 onClick={() => setShowDetails((prev) => !prev)}
                 className="text-[13px] text-neutral-600 hover:text-neutral-900 flex items-center gap-1 mt-0.5 group focus:outline-none"
               >
-                <span>to me</span>
+                <span>{email.isSent ? `to ${email.recipientName || toEmail}` : 'to me'}</span>
                 {showDetails ? (
                   <ChevronUp className="w-3.5 h-3.5 text-neutral-500 group-hover:text-neutral-800" />
                 ) : (
@@ -245,6 +245,32 @@ export function EmailDetailView({
         <div className="py-4 text-[14.5px] text-neutral-800 leading-relaxed whitespace-pre-line font-normal">
           {email.body}
         </div>
+
+        {/* Attachments */}
+        {email.attachments && email.attachments.length > 0 && (
+          <div className="mt-2 mb-3 flex flex-wrap gap-2.5">
+            {email.attachments.map((att, idx) => (
+              <div
+                key={idx}
+                className="flex items-center gap-3 p-2.5 pr-4 rounded-xl border border-neutral-200 bg-neutral-50/80 max-w-xs"
+              >
+                {att.imageUrl && (
+                  <img
+                    src={att.imageUrl}
+                    alt={att.name}
+                    className="w-10 h-10 rounded-lg object-cover border border-neutral-200 shrink-0"
+                  />
+                )}
+                <div className="min-w-0">
+                  <div className="text-[13px] font-medium text-neutral-800 truncate">
+                    {att.name}
+                  </div>
+                  <div className="text-[11px] text-neutral-500">{att.size}</div>
+                </div>
+              </div>
+            ))}
+          </div>
+        )}
 
         {/* Reply Box if opened */}
         {showReplyBox && (

@@ -27,6 +27,7 @@ interface NavigationDrawerProps {
   activeCategory: ActiveCategory;
   onSelectCategory: (category: ActiveCategory) => void;
   onLockApp?: () => void;
+  sentCount?: number;
 }
 
 export function NavigationDrawer({
@@ -35,6 +36,7 @@ export function NavigationDrawer({
   activeCategory,
   onSelectCategory,
   onLockApp,
+  sentCount = 30,
 }: NavigationDrawerProps) {
   if (!isOpen) return null;
 
@@ -186,14 +188,17 @@ export function NavigationDrawer({
           {/* Sent */}
           <button
             onClick={() => handleCategoryClick('sent')}
-            className={`w-full flex items-center gap-4 px-6 py-2.5 text-sm font-medium transition-colors ${
+            className={`w-full flex items-center justify-between px-6 py-2.5 text-sm font-medium transition-colors ${
               activeCategory === 'sent'
                 ? 'bg-[#c2e7ff]/70 text-[#001d35] font-semibold'
                 : 'text-neutral-700 hover:bg-neutral-100'
             }`}
           >
-            <Send className="w-5 h-5 text-neutral-600" />
-            <span>Sent</span>
+            <div className="flex items-center gap-4">
+              <Send className="w-5 h-5 text-neutral-600" />
+              <span>Sent</span>
+            </div>
+            <span className="text-xs font-semibold text-neutral-600">{sentCount}</span>
           </button>
 
           {/* Drafts */}

@@ -46,18 +46,18 @@ export function AccountSwitcherModal({
               <img
                 src={avatarUrl}
                 alt="Profile"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[50%_42%] scale-[1.22]"
               />
             ) : (
               <div className="w-full h-full bg-[#0b57d0] text-white flex items-center justify-center text-xl font-bold">
-                R
+                G
               </div>
             )}
           </div>
 
-          <h3 className="font-semibold text-neutral-900 text-[15px]">Raghuraman Seetharaman</h3>
+          <h3 className="font-semibold text-neutral-900 text-[15px]">GCR Tech Raja</h3>
           <p className="text-neutral-600 text-sm mt-0.5 font-normal">
-            r32071381@gmail.com
+            gcrtech.raja@gmail.com
           </p>
 
           <button

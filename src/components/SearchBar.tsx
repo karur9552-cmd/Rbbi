@@ -113,14 +113,14 @@ export function SearchBar({
                 src={avatarUrl}
                 alt="Account profile"
                 referrerPolicy="no-referrer"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-cover object-[50%_42%] scale-[1.22]"
                 onError={(e) => {
                   (e.currentTarget as HTMLElement).style.display = 'none';
                 }}
               />
             ) : null}
             <div className="w-full h-full bg-[#0b57d0] text-white flex items-center justify-center font-medium text-xs">
-              R
+              G
             </div>
           </button>
         )}

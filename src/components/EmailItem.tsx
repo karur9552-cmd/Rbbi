@@ -40,13 +40,13 @@ export function EmailItem({ email, onSelect, onToggleStar }: EmailItemProps) {
 
       {/* Email Information Middle Block */}
       <div className="flex-1 min-w-0 pr-2">
-        {/* Sender Name */}
+        {/* Sender Name or Recipient for Sent */}
         <div
           className={`text-[15px] leading-tight truncate ${
             isUnread ? 'font-bold text-neutral-900' : 'font-normal text-neutral-800'
           }`}
         >
-          {email.sender}
+          {email.isSent ? `To: ${email.recipientName || email.toEmail}` : email.sender}
         </div>
 
         {/* Subject Line */}

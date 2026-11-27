@@ -3,6 +3,57 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-nov-binance-reply-754',
+    sender: 'Binance Support',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Urgent Confirmation — Release of 10,000 USDT Investment (24–48 Hours)',
+    snippet: 'We have received your emergency confirmation. We will analyse your request and return your investment within 24 to 48 hours...',
+    body: `Dear Valued User (gcrtech.raja@gmail.com),
+
+Thank you for your prompt re-confirmation received on 27/11/2026 at 7:49 PM regarding the emergency release of your 10,000.00 USDT investment principal.
+
+We understand the urgency of your financial requirement and acknowledge your confirmation to proceed with the full principal return without any profit. Our dedicated Binance Support, Risk Compliance, and Settlement Analysis Team has officially prioritized your ticket and begun a comprehensive review of your account and investment ledger.
+
+Detailed Case & Settlement Summary:
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Account Email: gcrtech.raja@gmail.com
+• Confirmation Received: 27/11/2026, 7:49 PM
+• Priority Level: High (Emergency Settlement Request)
+• Invested Principal Amount: 10,000.00 USDT
+• Profit / Yield Adjustment: 0.00 USDT (Confirmed No Profit)
+• Final Refundable Amount: 10,000.00 USDT
+• Current Processing Stage: Final Verification & Settlement Analysis
+• Estimated Release Window: 24 to 48 Hours
+
+What Happens During the Next 24 to 48 Hours:
+1. Request & Ledger Analysis: Our automated and manual compliance specialists are verifying your original 10,000 USDT deposit records, active allocation lock status, and internal wallet balances to ensure complete accuracy.
+2. Security & Anti-Fraud Clearance: To safeguard your funds against unauthorized withdrawals, our security system conducts a mandatory verification check on your account activity, registered email, and withdrawal eligibility.
+3. Final Principal Release & Credit: Once analysis and clearance are finalized, your entire investment principal of 10,000.00 USDT will be released and credited directly to your Binance Spot Wallet within 24 to 48 hours.
+
+Important Reminders:
+• As previously confirmed, because the investment is being withdrawn prior to completion under emergency principal return terms, no profit, interest, or promotional bonus will be added—only your original 10,000.00 USDT principal will be returned.
+• Please do not submit duplicate withdrawal tickets for the same transaction during this 24–48 hour analysis window, as multiple tickets may reset your queue position.
+• Once the 10,000.00 USDT credit is completed, you will receive an automated confirmation email and in-app notification immediately.
+
+If you need any further assistance or have additional verification details to share, please reply directly to this thread referencing Ticket ID BN-SUP-20261127-7941.
+
+Thank you for your patience, trust, and cooperation with Binance.
+
+Warm regards,
+Binance Support & Settlement Team
+Binance Global Operations
+support@binance.com`,
+    time: '7:54 PM',
+    unread: true,
+    starred: false,
+    category: 'primary',
+    dateDetail: '27/11/2026, 7:54 PM',
+  },
+  {
     id: 'email-nov-binance-reply',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
@@ -33,7 +84,7 @@ Best regards,
 Binance Support Team
 support@binance.com`,
     time: '7:31 PM',
-    unread: true,
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '27/11/2026, 7:31 PM',
@@ -290,23 +341,39 @@ support@binance.com`,
     category: 'primary',
     dateDetail: 'Nov 6, 2026, 2:15 PM',
   },
+  // 30 Sent Emails (Nov 2026 up to Today Nov 27)
   {
-    id: 'email-nov-14',
-    sender: 'DigitalOcean',
-    senderEmail: 'support@digitalocean.com',
-    toEmail: 'gcrtech.raja@gmail.com',
-    avatarText: 'D',
-    avatarColor: 'bg-[#0080ff]',
-    subject: 'Weekly Droplet backup completed',
-    snippet: 'Automated backup for prod-blr-01 completed on Nov 4, 2026...',
-    body: `Hello,\n\nThe scheduled weekly backup for your Droplet "prod-blr-01" (blr1 region) completed successfully on Nov 4, 2026.\n\nSnapshot Size: 18.4 GB\nStatus: Healthy\n\nDigitalOcean Cloud`,
-    time: 'Nov 4',
+    id: 'sent-binance-confirm-749',
+    isSent: true,
+    sender: 'GCR Tech Raja',
+    senderEmail: 'gcrtech.raja@gmail.com',
+    recipientName: 'support@binance.com',
+    toEmail: 'support@binance.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Request for Immediate Return of 10,000 USDT Investment Amount',
+    snippet: 'I need USDT in an emergency, so please release my 10,000 USDT investment immediately...',
+    body: `Dear Binance Support Team,
+
+I confirm once again that I agree to the no-profit terms. I need the USDT urgently due to a personal emergency, so please release my 10,000.00 USDT investment amount as soon as possible.
+
+Confirmation Details:
+• Account Email: gcrtech.raja@gmail.com
+• Confirmed Principal Return: 10,000.00 USDT (No Profit)
+• Request Time: 27/11/2026, 7:49 PM
+
+Please process this release immediately on priority.
+
+Thank you,
+Raja
+gcrtech.raja@gmail.com`,
+    time: '7:49 PM',
     unread: false,
     starred: false,
-    category: 'updates',
-    dateDetail: 'Nov 4, 2026, 5:30 AM',
+    category: 'primary',
+    dateDetail: '27/11/2026, 7:49 PM',
   },
-  // 30 Sent Emails (Nov 2026 up to Today Nov 27)
   {
     id: 'sent-binance-request',
     isSent: true,
@@ -845,23 +912,5 @@ gcrtech.raja@gmail.com`,
     starred: false,
     category: 'primary',
     dateDetail: 'Nov 2, 2026, 3:15 PM',
-  },
-  {
-    id: 'sent-29',
-    isSent: true,
-    sender: 'GCR Tech Raja',
-    senderEmail: 'gcrtech.raja@gmail.com',
-    recipientName: 'Murali Krishna',
-    toEmail: 'murali@sunrisebuilders.in',
-    avatarText: 'M',
-    avatarColor: 'bg-[#b45309]',
-    subject: 'Site Gallery Image Optimization Complete',
-    snippet: 'Hi Murali, Compressed all 45 property photos to WebP...',
-    body: `Hi Murali,\n\nCompressed all 45 property gallery images to WebP format — page load speed improved from 4.2s to 1.1s.\n\nRegards,\nRaja`,
-    time: 'Nov 1',
-    unread: false,
-    starred: false,
-    category: 'primary',
-    dateDetail: 'Nov 1, 2026, 5:45 PM',
   },
 ];

@@ -1142,7 +1142,46 @@ support@binance.com`,
     category: 'primary',
     dateDetail: 'Sep 11, 2026, 11:05 AM',
   },
-  // 30 Sent Emails (Nov 2026 up to Today Nov 27)
+  // Sent Emails (Nov 2026 up to Today Nov 28)
+  {
+    id: 'sent-binance-followup-439',
+    isSent: true,
+    sender: 'Raja Gopal',
+    senderEmail: 'gcrtech.raja@gmail.com',
+    recipientName: 'support@binance.com',
+    toEmail: 'support@binance.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Urgent Follow-Up — Approximate Time for 10,000 USDT Investment Return',
+    snippet: 'Could you please tell me approximately when my investment return will be received? I am in a lot of problems and a critical situation...',
+    body: `Dear Binance Support Team,
+
+I am writing to follow up regarding the return of my 10,000.00 USDT investment principal (Ticket Reference ID: BN-SUP-20261127-7941), which I already confirmed on 27/11/2026.
+
+Could you please let me know approximately when I will receive my 10,000.00 USDT investment return?
+
+Right now I am going through a lot of problems and facing a very critical situation. It would be extremely useful and helpful for me if the investment return could be processed and credited as early as possible.
+
+Follow-Up Details:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Principal Amount: 10,000.00 USDT (No Profit)
+• Follow-Up Date & Time: 28/11/2026, 4:39 PM
+
+Kindly look into this urgently and let me know the approximate release time or date. If it can be released early, it will help me greatly.
+
+Thank you for your support and understanding.
+
+Sincerely,
+Raja Gopal
+gcrtech.raja@gmail.com`,
+    time: '4:39 PM',
+    unread: false,
+    starred: false,
+    category: 'primary',
+    dateDetail: '28/11/2026, 4:39 PM',
+  },
   {
     id: 'sent-binance-confirm-749',
     isSent: true,
@@ -1169,7 +1208,7 @@ Please process this release immediately on priority.
 Thank you,
 Raja Gopal
 gcrtech.raja@gmail.com`,
-    time: '7:49 PM',
+    time: 'Nov 27',
     unread: false,
     starred: false,
     category: 'primary',
@@ -1204,7 +1243,7 @@ Thank you for your prompt assistance.
 Sincerely,
 Raja Gopal
 gcrtech.raja@gmail.com`,
-    time: '7:20 PM',
+    time: 'Nov 27',
     unread: false,
     starred: false,
     category: 'primary',
@@ -1222,7 +1261,7 @@ gcrtech.raja@gmail.com`,
     subject: 'Final Vercel Deployment Link & Build Status',
     snippet: 'Hi Arun, The latest production build has been deployed and verified...',
     body: `Hi Arun,\n\nThe latest production build has been deployed to Vercel and all UI screens have been verified on mobile.\n\nLet me know once you review it.\n\nRegards,\nRaja Gopal\ngcrtech.raja@gmail.com`,
-    time: '11:30 AM',
+    time: 'Nov 27',
     unread: false,
     starred: false,
     category: 'primary',
@@ -1240,7 +1279,7 @@ gcrtech.raja@gmail.com`,
     subject: 'Re: API Integration Credentials & Webhook URL',
     snippet: 'Hi Karthik, Attached the updated endpoint URLs for staging...',
     body: `Hi Karthik,\n\nI have updated the webhook endpoint URLs for the staging environment and verified the payload signature.\n\nPlease run a test trigger from your end.\n\nThanks,\nRaja Gopal`,
-    time: '10:05 AM',
+    time: 'Nov 27',
     unread: false,
     starred: false,
     category: 'primary',

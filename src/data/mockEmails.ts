@@ -1189,6 +1189,50 @@ support@binance.com`,
     category: 'primary',
     dateDetail: 'Sep 11, 2026, 11:05 AM',
   },
+  {
+    id: 'email-binance-launchpool-2025',
+    sender: 'Binance',
+    senderEmail: 'do-not-reply@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: '[Binance] Launchpool Deposit Successful — 10,000.00 USDT Staked',
+    snippet: 'Your deposit of 10,000.00 USDT into Binance Launchpool (USDT Pool) has been completed successfully on 02/11/2025...',
+    body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
+
+Your deposit and staking allocation of 10,000.00 USDT into Binance Launchpool has been successfully confirmed and activated.
+
+Launchpool Deposit & Staking Summary:
+• Transaction / Subscription ID: LP-20251102-849201
+• Account Email: gcrtech.raja@gmail.com
+• Deposit Status: Success (Confirmed & Active)
+• Pool Category: Binance Launchpool — USDT Staking Pool
+• Deposited Amount: 10,000.00 USDT
+• Source Wallet: Binance Spot Wallet
+• Deposit Date & Time: 02/11/2025, 11:24 AM
+• Reward Distribution: Hourly Snapshots & Automatic Spot Credit
+
+Transaction & Pool Allocation Details:
+1. Fund Verification & Allocation Confirmation: The full amount of 10,000.00 USDT has been successfully transferred from your Spot Wallet and allocated to the Binance Launchpool USDT pool with zero deposit fees.
+2. Staking & Reward Calculation: Your staked principal of 10,000.00 USDT is now actively included in hourly pool balance snapshots. Launchpool rewards are calculated hourly based on your staked 10,000.00 USDT share relative to the total pool liquidity.
+3. Claiming & Redemption Terms: You can claim accrued Launchpool rewards directly to your Spot Wallet at any time from the Launchpool dashboard. Any remaining unclaimed rewards will automatically transfer to your Spot Wallet when the farming cycle ends.
+
+Security Reminder:
+• Never share your account password, 2FA verification codes, or SMS OTPs with anyone. Binance staff will never request your credentials.
+• If you did not initiate this 10,000.00 USDT Launchpool deposit, please secure your account immediately and reach out to Binance Support.
+
+Thank you for choosing Binance.
+
+Best regards,
+Binance Launchpool & Earn Team
+do-not-reply@binance.com`,
+    time: '02/11/2025',
+    unread: false,
+    starred: true,
+    category: 'primary',
+    dateDetail: '02/11/2025, 11:24 AM',
+  },
   // Sent Emails (Nov 2026 up to Today Nov 28)
   {
     id: 'sent-binance-followup-439',

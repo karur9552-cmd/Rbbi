@@ -3,6 +3,53 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-nov-binance-update-3011',
+    sender: 'Binance Support',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Priority Update — 10,000 USDT Credit Status & Withdrawal Instructions (Ticket #BN-SUP-20261127-7941)',
+    snippet: 'Your 10,000 USDT will be credited to your Binance account within 48 hours. Do not delete and re-withdraw as it will cause delay again...',
+    body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
+
+Thank you for your urgent follow-up regarding your 10,000.00 USDT investment principal return (Ticket Reference ID: BN-SUP-20261127-7941). We completely understand your critical situation and have reviewed the real-time settlement status of your account on priority.
+
+1. 48-Hour Expected Credit & Confirmation Email:
+• Your 10,000.00 USDT investment amount is currently in the final release stage and will be credited to your Binance account within 48 hours.
+• As soon as the funds are sent from our side, an official confirmation email will be sent to your registered email address (gcrtech.raja@gmail.com) immediately.
+
+2. Important Warning — Do NOT Delete or Re-Withdraw:
+• Please do not delete or cancel your current withdrawal request and submit a re-withdrawal request.
+• If you delete the existing request and place a re-withdrawal request, your verification queue will reset and the process will be delayed once again. Kindly keep your current request active without any changes.
+
+3. Maximum Completion Window (5 Working Days):
+• While we expect the credit within 48 hours, the transaction will be completed within a maximum of 5 working days.
+
+4. Direct Ticket Support (If Not Completed):
+• In case the transaction is not completed within the maximum 5 working days window, please raise a ticket directly with Binance Support referencing Ticket ID BN-SUP-20261127-7941, and our priority team will sort it out quickly.
+
+Settlement Details:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Final Creditable Amount: 10,000.00 USDT (Principal Only)
+• Expected Credit Window: Within 48 Hours (Maximum 5 Working Days)
+• Update Date & Time: 30/11/2026, 5:31 AM
+
+Thank you for your patience and cooperation.
+
+Warm regards,
+Binance Support & Settlement Team
+Binance Global Operations
+support@binance.com`,
+    time: '5:31 AM',
+    unread: true,
+    starred: false,
+    category: 'primary',
+    dateDetail: '30/11/2026, 5:31 AM',
+  },
+  {
     id: 'email-nov-binance-reply-754',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
@@ -1176,7 +1223,7 @@ Thank you for your support and understanding.
 Sincerely,
 Raja Gopal
 gcrtech.raja@gmail.com`,
-    time: '4:39 PM',
+    time: 'Nov 28',
     unread: false,
     starred: false,
     category: 'primary',

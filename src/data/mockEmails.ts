@@ -3,6 +3,48 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-dec-binance-processing-0512',
+    sender: 'Binance Support',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Withdrawal In Progress — Final Processing & Quick Completion Assurance (Ticket #BN-SUP-20261127-7941)',
+    snippet: 'Thank you for your patience. Your withdrawal is currently processing and will succeed very soon. Please do not panic...',
+    body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
+
+Thank you very much for waiting patiently and cooperating with our team during this process. We truly appreciate your trust and understanding.
+
+We are pleased to inform you that your withdrawal request (Ticket Reference ID: BN-SUP-20261127-7941) is currently in the active processing stage and moving smoothly through final settlement clearance.
+
+Current Withdrawal Status & Timeline:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Withdrawal Amount: 10,000.00 USDT (Principal Return)
+• Current Status: Processing (Priority Settlement Queue)
+• Expected Completion: Very Soon
+• Update Date & Time: 05/12/2026, 4:15 AM
+
+What You Need to Know Right Now:
+1. Active Processing Underway: Our settlement and payout engine has already picked up your request for final dispatch. Your withdrawal is being processed on priority and will be completed successfully very soon.
+2. Please Do Not Panic: There is absolutely no need to worry or panic. Your funds are completely safe and verified in our system, and your withdrawal will be processed quickly without any further intervention needed from your side.
+3. Confirmation Upon Completion: Once the transaction completes and the USDT is credited, you will immediately receive an official confirmation email and an in-app notification on your Binance account.
+4. Keep Request Unchanged: Kindly allow the automated settlement to finish and avoid cancelling or re-submitting your request.
+
+Thank you once again for your patience. Our team is monitoring your payout closely to ensure a quick and smooth completion very soon.
+
+Warm regards,
+Binance Support & Settlement Team
+Binance Global Operations
+support@binance.com`,
+    time: '4:15 AM',
+    unread: true,
+    starred: false,
+    category: 'primary',
+    dateDetail: '05/12/2026, 4:15 AM',
+  },
+  {
     id: 'email-nov-binance-update-3011',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
@@ -43,8 +85,8 @@ Warm regards,
 Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
-    time: '5:31 AM',
-    unread: true,
+    time: 'Nov 30',
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '30/11/2026, 5:31 AM',
@@ -95,7 +137,7 @@ Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
     time: 'Nov 27',
-    unread: true,
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '27/11/2026, 7:54 PM',

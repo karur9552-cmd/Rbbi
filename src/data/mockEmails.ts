@@ -3,6 +3,54 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-dec-binance-funding-1140',
+    sender: 'Binance Support',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Escalated as Urgent Priority — Forwarded to Funding Department (USDT Handling Team)',
+    snippet: 'We have reviewed your email. Your withdrawal has moved to the processing stage with no further delay, and your mail has been forwarded as Urgent Priority...',
+    body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
+
+We have received and carefully reviewed your email sent today (05/12/2026 at 10:46 AM) regarding your family emergency and Ticket Reference ID BN-SUP-20261127-7941.
+
+Please be assured of the following status update regarding your 10,000.00 USDT withdrawal request:
+
+1. Moved to Processing Stage (No Further Delay):
+• Your withdrawal request has already moved into the active processing stage.
+• From this point onward, there will be no further time delay on your settlement.
+• Because processing is already underway, there is a strong chance that you may receive the funds today (05/12/2026) itself.
+
+2. Escalated as "Urgent Priority" to Funding Department:
+• Understanding the urgency of your family emergency, we have officially forwarded your email marked as "Urgent Priority" to our Funding Department (USDT Handling Team).
+
+3. Exact Release Date & Time Confirmation:
+• Our Funding Department (USDT Handling Team) is reviewing the immediate dispatch schedule for your account and will send you a dedicated email directly from their side with the exact release date and time.
+
+Escalation Summary:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Withdrawal Amount: 10,000.00 USDT (Principal Return)
+• Current Stage: Processing Stage (No Further Delay)
+• Escalated To: Funding Department (USDT Handling Team)
+• Priority Tag: Urgent Priority
+• Update Date & Time: 05/12/2026, 11:40 AM
+
+Please keep an eye on your inbox for the upcoming confirmation email from our Funding Department with the exact date and time.
+
+Warm regards,
+Binance Support & Settlement Team
+Binance Global Operations
+support@binance.com`,
+    time: '11:40 AM',
+    unread: true,
+    starred: false,
+    category: 'primary',
+    dateDetail: '05/12/2026, 11:40 AM',
+  },
+  {
     id: 'email-dec-binance-processing-0512',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
@@ -39,7 +87,7 @@ Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
     time: '4:15 AM',
-    unread: true,
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '05/12/2026, 4:15 AM',
@@ -1275,7 +1323,46 @@ do-not-reply@binance.com`,
     category: 'primary',
     dateDetail: '02/11/2025, 11:24 AM',
   },
-  // Sent Emails (Nov 2026 up to Today Nov 28)
+  // Sent Emails (Nov–Dec 2026 up to Today Dec 5)
+  {
+    id: 'sent-binance-urgent-0512',
+    isSent: true,
+    sender: 'Raja Gopal',
+    senderEmail: 'gcrtech.raja@gmail.com',
+    recipientName: 'support@binance.com',
+    toEmail: 'support@binance.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Withdrawal In Progress — Final Processing & Quick Completion Assurance (Ticket #BN-SUP-20261127-7941)',
+    snippet: 'Thanks for your mail. You mentioned "very soon" for the investment withdrawal, and it has already been 9 days since I raised the withdrawal...',
+    body: `Dear Binance Support Team,
+
+Thanks for your mail earlier today regarding Ticket Reference ID BN-SUP-20261127-7941. In your reply, you mentioned that my investment withdrawal will be completed "very soon."
+
+However, it has already been 9 days since I originally raised the withdrawal request for my 10,000.00 USDT investment principal, and I am still waiting for the funds to arrive.
+
+Right now I am facing a very serious family emergency, and I urgently need this amount. Kindly tell me the exact date and time when you will release my withdrawal. Please try your level best to process and release it so that I receive the funds within today (05/12/2026) itself, because it is very urgent for me.
+
+Request Summary:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Withdrawal Amount: 10,000.00 USDT (Principal Return)
+• Days Elapsed Since Request: 9 Days
+• Reason: Urgent Family Emergency
+• Message Sent Time: 05/12/2026, 10:46 AM
+
+Please prioritize this request and confirm the exact release date and time right away.
+
+Thank you,
+Raja Gopal
+gcrtech.raja@gmail.com`,
+    time: '10:46 AM',
+    unread: false,
+    starred: false,
+    category: 'primary',
+    dateDetail: '05/12/2026, 10:46 AM',
+  },
   {
     id: 'sent-binance-followup-439',
     isSent: true,

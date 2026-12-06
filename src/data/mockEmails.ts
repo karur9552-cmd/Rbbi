@@ -3,6 +3,47 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-dec-binance-funding-0612',
+    sender: 'Binance Support',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Official Confirmation from Funding Department — Exact Release Date & Time (Ticket #BN-SUP-20261127-7941)',
+    snippet: 'We have checked with the Funding Department. Your investment of 10,000 USDT will be released by December 8, 2026 at 5:30 PM at the latest...',
+    body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
+
+Thank you for your follow-up message regarding your urgent investment return request (Ticket Reference ID: BN-SUP-20261127-7941). 
+
+We have directly coordinated with our Funding Department (USDT Handling Team) following your priority escalation. They have reviewed your account settlement queue and provided the final confirmed release schedule for your 10,000.00 USDT investment principal.
+
+Official Funding Department Release Schedule:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Principal Amount to Release: 10,000.00 USDT (No Profit)
+• Confirmed Release Deadline: December 8, 2026, at 5:30 PM (Latest)
+• Handling Department: Funding Department & USDT Settlement Team
+• Update Date & Time: 06/12/2026, 1:12 PM
+
+Important Details Regarding Your Release:
+1. Guaranteed Dispatch Window: The Funding Department has officially scheduled and locked your payout. Your 10,000.00 USDT investment return will be fully released and credited to your Binance Spot Wallet no later than December 8, 2026, at 5:30 PM.
+2. Direct Credit Notification: As soon as the transaction is successfully executed and broadcasted on-chain/internal ledger, you will receive an automated confirmation email and app push notification immediately.
+3. No Further Action Needed: Your request is locked in the priority dispatch queue, so please maintain your current request without any cancellation or re-submission.
+
+We sincerely apologize for the delay you have experienced and appreciate your continued patience as our Funding Department finalizes your urgent payout.
+
+Warm regards,
+Binance Support & Settlement Team
+Binance Global Operations
+support@binance.com`,
+    time: '1:12 PM',
+    unread: true,
+    starred: false,
+    category: 'primary',
+    dateDetail: '06/12/2026, 1:12 PM',
+  },
+  {
     id: 'email-dec-binance-funding-1140',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
@@ -45,7 +86,7 @@ Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
     time: 'Dec 5',
-    unread: true,
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '05/12/2026, 11:40 AM',

@@ -44,7 +44,7 @@ Warm regards,
 Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
-    time: '11:40 AM',
+    time: 'Dec 5',
     unread: true,
     starred: false,
     category: 'primary',
@@ -86,7 +86,7 @@ Warm regards,
 Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
-    time: '4:15 AM',
+    time: 'Dec 5',
     unread: false,
     starred: false,
     category: 'primary',
@@ -1323,7 +1323,45 @@ do-not-reply@binance.com`,
     category: 'primary',
     dateDetail: '02/11/2025, 11:24 AM',
   },
-  // Sent Emails (Nov–Dec 2026 up to Today Dec 5)
+  // Sent Emails (Nov–Dec 2026 up to Today Dec 6)
+  {
+    id: 'sent-binance-funding-followup-0612',
+    isSent: true,
+    sender: 'Raja Gopal',
+    senderEmail: 'gcrtech.raja@gmail.com',
+    recipientName: 'support@binance.com',
+    toEmail: 'support@binance.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Urgent Follow-Up — Still No Confirmation From Funding Department (Top Priority Release Request)',
+    snippet: 'I have still not received any confirmation from the Funding Department. Please check with them or ask them to update and return my investment on top priority...',
+    body: `Dear Binance Support Team,
+
+In your previous email on 05/12/2026, you informed me that my request (Ticket Reference ID: BN-SUP-20261127-7941) was forwarded as "Urgent Priority" to the Funding Department (USDT Handling Team) and that they would email me the exact release date and time.
+
+However, I still have not received any confirmation or update from the Funding Department yet.
+
+Kindly either check with the Funding Department right away and let me know the exact status, or ask the Funding Department to update me immediately from their side. Please treat this as Top Priority and urgently return my 10,000.00 USDT investment amount without any further delay.
+
+Urgent Request Details:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Investment Principal Amount: 10,000.00 USDT
+• Priority Level: TOP PRIORITY — Urgent Return Requested
+• Follow-Up Date & Time: 06/12/2026, 11:35 AM
+
+I am awaiting an immediate response and the urgent release of my investment.
+
+Sincerely,
+Raja Gopal
+gcrtech.raja@gmail.com`,
+    time: '11:35 AM',
+    unread: false,
+    starred: false,
+    category: 'primary',
+    dateDetail: '06/12/2026, 11:35 AM',
+  },
   {
     id: 'sent-binance-urgent-0512',
     isSent: true,
@@ -1357,7 +1395,7 @@ Please prioritize this request and confirm the exact release date and time right
 Thank you,
 Raja Gopal
 gcrtech.raja@gmail.com`,
-    time: '10:46 AM',
+    time: 'Dec 5',
     unread: false,
     starred: false,
     category: 'primary',

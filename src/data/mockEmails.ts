@@ -11,27 +11,27 @@ export const INITIAL_EMAILS: Email[] = [
     avatarText: 'B',
     avatarColor: 'bg-[#181A20]',
     subject: 'Re: Important Update Regarding Launchpool Release Date & Profit Withdrawal Option (Ticket #BN-SUP-20261127-7941)',
-    snippet: 'Launchpool release date is announced tomorrow morning. Please hold your withdrawal so you can withdraw with profit if satisfied, or within 1 hour if not...',
+    snippet: 'Launchpool release date is announced day after tomorrow morning. Please hold your withdrawal so you can withdraw with profit if satisfied...',
     body: `Dear Raja Gopal (gcrtech.raja@gmail.com),
 
 We are writing to you urgently regarding your investment return request (Ticket Reference ID: BN-SUP-20261127-7941).
 
-Launchpool release date is officially announced tomorrow morning. Therefore, we request you to kindly hold your withdrawal process temporarily. 
+Launchpool release date is officially announced day after tomorrow morning. Therefore, we request you to kindly hold your withdrawal process temporarily. 
 
 As per our records, you made your initial Launchpool investment on November 2, 2025 (Nov 2nd, 2025). That means you have waited patiently for over 13 months (401 days) through all this time. It would be extremely disappointing for you to walk away without receiving your rightful profit after waiting for so long.
 
-What You Can Do Tomorrow:
-1. Review the Launchpool Date: Once the official Launchpool release date is announced tomorrow morning, check the schedule.
+What You Can Do Then:
+1. Review the Launchpool Date: Once the official Launchpool release date is announced day after tomorrow morning, check the schedule.
 2. If You Are Satisfied with the Date: You can choose to proceed with your investment and withdraw your capital *along with your full accumulated profits*.
 3. If You Are NOT Satisfied with the Date: If the announced date does not meet your expectations, simply reply to us or inform us immediately, and we will process your withdrawal instantly. In that case, your full investment principal will be credited directly to your Binance spot wallet *within an hour*.
 
-Please just wait for one more day. Once the date is announced tomorrow morning, let us know what you decide. 
+Please just wait until day after tomorrow morning. Once the date is announced, let us know what you decide. 
 
 Summary:
 • Account Email: gcrtech.raja@gmail.com
 • Ticket Reference ID: BN-SUP-20261127-7941
 • Investment Date: November 2, 2025 (401 Days / ~13 Months Elapsed)
-• Action Requested: Hold withdrawal for 1 day until tomorrow morning's announcement
+• Action Requested: Hold withdrawal until day after tomorrow morning's announcement
 • Guarantee: If unsatisfied with date, withdrawal hits your spot wallet within 1 hour
 • Mail Received Time: 08/12/2026, 6:28 PM
 

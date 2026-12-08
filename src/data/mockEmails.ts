@@ -38,7 +38,7 @@ Binance Support & Settlement Team
 Binance Global Operations
 support@binance.com`,
     time: '1:12 PM',
-    unread: true,
+    unread: false,
     starred: false,
     category: 'primary',
     dateDetail: '06/12/2026, 1:12 PM',
@@ -1364,7 +1364,45 @@ do-not-reply@binance.com`,
     category: 'primary',
     dateDetail: '02/11/2025, 11:24 AM',
   },
-  // Sent Emails (Nov–Dec 2026 up to Today Dec 6)
+  // Sent Emails (Nov–Dec 2026 up to Today Dec 8)
+  {
+    id: 'sent-binance-delay-0812',
+    isSent: true,
+    sender: 'Raja Gopal',
+    senderEmail: 'gcrtech.raja@gmail.com',
+    recipientName: 'support@binance.com',
+    toEmail: 'support@binance.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: 'Re: Official Confirmation from Funding Department — Exact Release Date & Time (Ticket #BN-SUP-20261127-7941)',
+    snippet: 'You said investment will be released by Dec 8, 2026 at 5:30 PM, but till now USDT not received in my Binance spot wallet...',
+    body: `Dear Binance Support Team,
+
+You stated in your previous email that my investment would be released by December 8, 2026, at 5:30 PM at the latest. However, till now the USDT has not been received in my Binance spot wallet.
+
+As I have already mentioned multiple times, this is a very serious family emergency. 
+
+So please tell me the exact reason why you are delaying my withdrawal, and give me the correct time when I will actually receive it. 
+
+Urgent Inquiry Details:
+• Account Email: gcrtech.raja@gmail.com
+• Ticket Reference ID: BN-SUP-20261127-7941
+• Investment Principal: 10,000.00 USDT
+• Deadline Promised: 08/12/2026, 5:30 PM (Passed)
+• Message Sent Time: 08/12/2026, 5:37 PM
+
+I need an immediate explanation and the exact release confirmation right now.
+
+Sincerely,
+Raja Gopal
+gcrtech.raja@gmail.com`,
+    time: '5:37 PM',
+    unread: false,
+    starred: false,
+    category: 'primary',
+    dateDetail: '08/12/2026, 5:37 PM',
+  },
   {
     id: 'sent-binance-funding-followup-0612',
     isSent: true,

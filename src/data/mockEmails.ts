@@ -3,6 +3,44 @@ import binanceLogo from '../assets/images/binance-logo.svg';
 
 export const INITIAL_EMAILS: Email[] = [
   {
+    id: 'email-binance-announcement-1012',
+    sender: 'Binance Announcements',
+    senderEmail: 'support@binance.com',
+    toEmail: 'gcrtech.raja@gmail.com',
+    avatarImage: binanceLogo,
+    avatarText: 'B',
+    avatarColor: 'bg-[#181A20]',
+    subject: '[Official Announcement] Launchpool & Staked Investment Withdrawal Window Starting January 5, 2027',
+    snippet: 'Official Binance Announcement: Investment Withdrawal started Jan 5th, 2027. You can now withdraw your initial investment, accumulated profit, and waiting rewards together...',
+    body: `Dear Binance Community & Valued Users,
+
+Binance is pleased to announce the official global opening of the Investment Withdrawal and Reward Settlement window for all participants in long-term Launchpool and Staked Asset pools.
+
+Official Announcement & Schedule:
+• Announcement Title: Launchpool & Staked Investment Withdrawal Window Opening
+• Global Withdrawal Start Date: January 5, 2027 (05/01/2027)
+• Eligible Assets: Initial Principal Investments, Accumulated Trading Profits, and All Waiting / Bonus Rewards
+• Announcement Date & Time: 10/12/2026, 5:25 PM
+
+Key Highlights of the Withdrawal Window:
+1. Investment Withdrawal Started January 5, 2027: Starting January 5th, 2027, all users who participated in prolonged staking and Launchpool farming programs will have open, unhindered access to withdraw their funds directly to their Spot Wallets.
+2. Comprehensive Combined Payout: You do not need to separate your funds. When you initiate your withdrawal starting Jan 5, 2027, your initial investment principal, your accumulated trading profits, and all your waiting / bonus rewards will be aggregated and released together in a single comprehensive payout.
+3. Zero Penalty & Full Transparency: All rewards accrued during the waiting period have been fully calculated and audited. Users can claim 100% of their entitled yield without any early-withdrawal penalties.
+
+Further instructions and step-by-step UI guides on how to claim your combined principal, profit, and waiting rewards will be published on the Binance Announcement Center prior to January 5, 2027.
+
+Thank you for building the future of Web3 and decentralized finance with Binance.
+
+Best regards,
+Binance Official Announcements & Global Operations Team
+support@binance.com`,
+    time: '5:25 PM',
+    unread: true,
+    starred: false,
+    category: 'updates',
+    dateDetail: '10/12/2026, 5:25 PM',
+  },
+  {
     id: 'email-dec-binance-launchpool-hold-0812',
     sender: 'Binance Support',
     senderEmail: 'support@binance.com',
